@@ -41,8 +41,8 @@
     "log4js": "^6.6.1",
     "moment": "^2.29.4",
     "reflect-metadata": "^0.1.13",
-    "socket.io": "^4.5.2",
-    "socket.io-client": "^4.5.2"
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
   },
   "pkg": {
     "scripts": "app/**/*.js",
